@@ -4,12 +4,9 @@
 <p><strong>Landscape Mode<br /></strong>Hmm... Landscape mode mean your phone and the content displayed is in sideway. lol<br />It's suggested to have this on as the buttons are small enough already.</p>
 <p><strong>Start with Audio OFF<br /></strong>Yes, start with audio off. You can turn the audio back on in the control panel anytime.</p>
 <p><strong>Auto Layout Adjustment<br /></strong>This will remove every unnecessary items and leaving only the game iframe for the best display for fullscreen.</p>
-<p><strong>Broadcast Mode<br /></strong>For more infomation about this. Please read <a title="GTB-Kcanotify" href="https://github.com/antest1/GotoBrowser/wiki/Kcanotify">here</a>.</p>
+<p><strong>Broadcast Mode<br /></strong>For more infomation about this. Please read <a title="GTB-Kcanotify" href="https://github.com/antest1/GotoBrowser/wiki/Kcanotify-Related">here</a>.</p>
 <p><strong>Show Control Panel on<br /></strong>Have this able will turn on the control panel everytime you start the game. You can set a method to turn the panel on and off during gameplay in the advance setting.</p>
 <p><strong>Enable Keyboard Input<br /></strong>Disable this will have your keyboard&nbsp;restricted. If you are not planning to change any in-game variables, it's recommended to not have it on to prevent troubles with accidental taps on input slots.</p>
-
-***
-
 <h2>Advance Settings<br /><img src="https://i.imgur.com/f1Ff2He.png" alt="GTB Setting 2" width="500" height="981" /></h2>
 <p>You can enter this advance setting page by taping the gear on the top right concer.</p>
 <p><strong>Panel Open Method<br /></strong>This allow you to choose a method to turn the control panel on and off during gameplay.</p>
@@ -19,3 +16,15 @@
 <p><strong>Add Margin from Divider<br /></strong>This add some space around your game screen when you are in multi-window mode(aka split screen).</p>
 <p><strong>Subtitle Settings<br /></strong>Choose a language and download the latest data to make your subtitle work and up to date.</p>
 <p><strong>App Information<br /></strong>You can check your app version and manually check update here. Source code and DevTools can be checked here for developers.</p>
+
+***
+
+<h3><a href="https://github.com/antest1/GotoBrowser/wiki">Home Page</a></h3>
+<ul style="list-style-type: square;">
+<li>
+<p><strong><a title="Functions" href="https://github.com/antest1/GotoBrowser/wiki/Functions">Functions</a></strong></p>
+</li>
+<li>
+<p><strong><a title="Kcanotify" href="https://github.com/antest1/GotoBrowser/wiki/Kcanotify-Related">Usage with Kcanotify</a></strong></p>
+</li>
+</ul>
