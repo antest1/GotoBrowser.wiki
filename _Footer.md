@@ -1,0 +1,1 @@
+<p><strong><img src="https://i.imgur.com/lF6e53G.png" alt="GTB Banner" width="32" height="16" /> GotoBrowser Wiki~<br /></strong>Pages maintained by XxJimmy122xX and will be updated enough to match up the app versions.<br />Last Update Date: 14/6/2020 <img src="https://i.imgur.com/JbLrLi5.png" alt="GTB Icon" width="16" height="16" /></p>
