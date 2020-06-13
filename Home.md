@@ -11,6 +11,6 @@
 <p><strong><a title="Functions" href="https://github.com/antest1/GotoBrowser/wiki/Functions">Functions</a></strong></p>
 </li>
 <li>
-<p><a title="Kcanotify" href="https://github.com/antest1/GotoBrowser/wiki/Kcanotify"><strong>Usage with Kcanotify</strong></a></p>
+<p><a title="Kcanotify" href="https://github.com/antest1/GotoBrowser/wiki/Kcanotify-Related"><strong>Usage with Kcanotify</strong></a></p>
 </li>
 </ul>
